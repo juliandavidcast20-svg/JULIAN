@@ -1,0 +1,91 @@
+:root {
+    /* Paleta de Colores Tecnológica */
+    --accent-color: #6c5ce7;      /* Violeta para el logo y botón */
+    --accent-hover: #5649c1;      /* Violeta oscuro para hover */
+    --bg-dark: #121212;          /* Fondo de pantalla negro */
+    --card-bg: #1e1e1e;          /* Fondo de tarjeta gris muy oscuro */
+    --input-bg: #2d3436;         /* Fondo de los inputs gris */
+    --text-main: #ffffff;         /* Texto blanco */
+    --text-muted: #b2bec3;       /* Texto gris para placeholders */
+    --error-color: #ff7675;      /* Rojo para errores */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { background-color: var(--bg-dark); color: var(--text-main); overflow: hidden; }
+
+.hidden { display: none !important; }
+
+/* --- CENTRADO Y TARJETA CON COLOR --- */
+#login-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000; /* Fondo negro puro detrás */
+}
+
+.login-card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px; /* Bordes más redondeados */
+    box-shadow: 0 15px 35px rgba(108, 92, 231, 0.2); /* Sombra sutil con color violeta */
+    text-align: center;
+    width: 380px;
+    border: 1px solid #333; /* Borde sutil */
+}
+
+/* --- LOGO CON COLOR --- */
+.logo { font-size: 2.2rem; font-weight: bold; margin-bottom: 25px; color: white; letter-spacing: -1px; }
+.logo span { color: var(--accent-color); } /* El 'GEN' en violeta */
+
+h2 { margin-bottom: 25px; font-weight: 300; font-size: 1.5rem; }
+
+/* --- CAMPOS DE ENTRADA ESTILIZADOS --- */
+.input-container { margin-bottom: 25px; display: flex; flex-direction: column; gap: 15px; }
+
+input {
+    width: 100%;
+    padding: 14px 18px;
+    background: var(--input-bg);
+    border: 1px solid #444; /* Borde oscuro */
+    border-radius: 10px;    /* Bordes redondeados */
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;       /* Animación suave al hacer foco */
+}
+
+/* Efecto al hacer clic o foco en el input */
+input:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 10px rgba(108, 92, 231, 0.3);
+}
+
+/* Color del texto de ayuda (placeholder) */
+input::placeholder { color: var(--text-muted); }
+
+/* --- BOTÓN CON COLOR Y EFECTOS --- */
+button.btn-primary {
+    width: 100%;
+    padding: 14px;
+    background: var(--accent-color); /* Fondo violeta */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s; /* Animación de hover */
+    box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4); /* Sombra del botón */
+}
+
+/* Efectos al pasar el ratón */
+button.btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px); /* Pequeño levantamiento */
+    box-shadow: 0 8px 20px rgba(108, 92, 231, 0.6);
+}
+
+/* Estilo para el mensaje de error con color */
+.error { color: var(--error-color); margin-top: 20px; font-size: 0.9rem; }

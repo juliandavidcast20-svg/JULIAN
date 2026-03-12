@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen | Identificación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme"> <section id="login-section">
+        <div class="login-card coloured-design">
+            <div class="logo">NEXT<span>GEN</span></div>
+            <h2>Identificación</h2>
+            <form id="login-form">
+                <div class="input-container">
+                    <input type="text" id="username" placeholder="Usuario (admin)" required autocomplete="off">
+                    <input type="password" id="password" placeholder="Contraseña (1234)" required>
+                </div>
+                <button type="submit" class="btn-primary">Entrar al Sistema</button>
+            </form>
+            <p id="error-msg" class="error hidden">Credenciales incorrectas</p>
+        </div>
+    </section>
+
+    <section id="main-portal" class="hidden">
+        </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
